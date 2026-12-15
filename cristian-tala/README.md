@@ -112,7 +112,7 @@ Ayudar a founders (tech y no-tech) a construir negocios reales usando tecnologí
 ### Afiliados (usar cuando aplique naturalmente)
 | Plataforma | Link |
 |-----------|------|
-| n8n | `https://n8n.partnerlinks.io/wpqwwllhiznx` |
+| n8n | `https://n8n.partnerlinks.io/a5noxz62h0vk` |
 | Hostinger | `https://hostinger.com?REFERRALCODE=1CRISTIAN62` |
 | Amazon | Tag: `cristiantal04-20` |
 
